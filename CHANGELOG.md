@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.1.3](https://github.com/na3shkw/immich-windows-sync/compare/v0.1.2...v0.1.3) - 2026-12-16
+
+### Other Changes
+- Bump vite from 8.3.4 to 8.4.4 in /frontend by @dependabot[bot] in https://github.com/na3shkw/immich-windows-sync/pull/26
+
 ## [v0.1.2](https://github.com/na3shkw/immich-windows-sync/compare/v0.1.1...v0.1.2) - 2026-11-14
 
 ### Other Changes
